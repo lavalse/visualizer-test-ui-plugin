@@ -1,0 +1,23 @@
+id: my-plugin
+name: My plugin
+version: 1.0.0
+extensions:
+  - id: demo-widget
+    type: widget
+    name: Demo Widget
+    description: Demo widget
+    widgetLayout:
+      defaultLocation:
+        zone: outer
+        section: left
+        area: top
+  - id: demo-infobox-block-1
+    type: infoboxBlock
+    name: Demo Infobox Block 1
+  - id: demo-infobox-block-2
+    type: infoboxBlock
+    name: Demo Infobox Block 2
+  - id: demo-story-block
+    type: storyBlock
+    name: Demo Story Block
+  
